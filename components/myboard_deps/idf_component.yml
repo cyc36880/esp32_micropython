@@ -1,0 +1,4 @@
+## 约束 TinyUSB 组件版本，避免 MicroPython 1.24.1 的 esp_tinyusb 1.0.x
+## 与最新 tinyusb 0.2x 不兼容（CFG_TUD_CDC_EP_BUFSIZE 未定义）。
+dependencies:
+  espressif/tinyusb: "0.15.0~5"

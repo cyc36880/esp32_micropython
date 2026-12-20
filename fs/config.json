@@ -1,0 +1,6 @@
+{
+    "board": "MYBOARD-S3",
+    "version": 1,
+    "features": ["wifi", "ble", "littlefs"],
+    "note": "这个文件被固化在 LittleFS 镜像里，烧录后即存在于板子上"
+}

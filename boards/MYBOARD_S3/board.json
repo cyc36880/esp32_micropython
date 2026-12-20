@@ -1,0 +1,16 @@
+{
+    "deploy": [],
+    "docs": "",
+    "features": [
+        "BLE",
+        "External Flash",
+        "External RAM",
+        "WiFi"
+    ],
+    "mcu": "esp32s3",
+    "product": "MYBOARD-S3",
+    "thumbnail": "",
+    "url": "",
+    "vendor": "zishen",
+    "variants": {}
+}

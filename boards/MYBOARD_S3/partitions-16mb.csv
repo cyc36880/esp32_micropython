@@ -1,0 +1,9 @@
+# MYBOARD_S3 / 16 MiB Flash 分区表
+#   factory : 固件（app）3 MiB
+#   vfs     : LittleFS 用户文件系统 8 MiB
+# 注意：Makefile 会从本文件读取 vfs 的 offset/size，改动后无需改别的文件。
+# Name,   Type, SubType, Offset,   Size,     Flags
+nvs,      data, nvs,     0x9000,   0x6000,
+phy_init, data, phy,     0xf000,   0x1000,
+factory,  app,  factory, 0x10000,  0x2F0000,
+vfs,      data, fat,     0x300000, 0x800000,
